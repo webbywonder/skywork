@@ -320,6 +320,10 @@ section { padding: 90px 0; }
 .c-item h5 { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .c-item p { margin: 0; color: var(--ink); font-size: 15.5px; }
 .c-item a { font-weight: 600; }
+.transit { list-style: none; margin: 0; padding: 0; }
+.transit li { display: flex; gap: 10px; padding: 3px 0; color: var(--ink); font-size: 15.5px; }
+.transit i { flex: 0 0 20px; color: var(--sky); font-size: 19px; line-height: 1.3; }
+.transit b { font-weight: 600; }
 .map-wrap { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
 .map-wrap iframe { width: 100%; display: block; filter: grayscale(0.15); }
 

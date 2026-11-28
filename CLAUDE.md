@@ -61,7 +61,7 @@ Reviews are loaded from `reviews.json` via AJAX (`js/main.js:75-126`) and displa
 ## Common Development Tasks
 
 ### Updating Pricing
-Edit the pricing cards in the `.price-grid` section of `index.html`. Update the timestamp in the `.updated` line when prices change.
+Edit the pricing cards in the `.price-grid` section of `index.html`, and the advance-payment offers in the `.offers` panel just below it. Update the timestamp in the `.updated` line when prices change. Prices also appear in the meta description and `priceRange` in `index.html`, in `llms.txt` and `llms-full.txt`, and in `docs/GOOGLE_BUSINESS_PROFILE_COPY.md`, so change them there too.
 
 ### Adding/Removing Reviews
 Edit `reviews.json`. The reviews array is automatically split into three rows (three balanced thirds via Math.ceil(reviews.length / 3)) by `js/main.js:79-81`. Each review requires: `reviewer_name`, `rating`, `review_date`, `reviewer_stats`, `review_text`, `customer_type`.

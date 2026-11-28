@@ -167,6 +167,18 @@ section { padding: 90px 0; }
   font-size: 11px; font-weight: 600; letter-spacing: 1px;
   padding: 4px 12px; border-radius: 20px;
 }
+.offers { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 30px 28px; margin-top: 22px; }
+.offers h3 { margin: 0; }
+.offers-sub { font-size: 14.5px; color: var(--muted); margin: 6px 0 0; }
+.offer-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 22px; border-top: 1px solid var(--line); }
+.offer { padding: 22px 24px 0; }
+.offer:first-child { padding-left: 0; }
+.offer + .offer { border-left: 1px solid var(--line); }
+.offer .name { font-size: 14px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.offer .amount { font-family: "Gloock", serif; font-size: 30px; color: var(--ink); }
+.offer .amount small { font-family: "Schibsted Grotesk", sans-serif; font-size: 14px; color: var(--muted); }
+.offer .save { font-size: 14px; font-weight: 600; color: var(--sky); margin-top: 3px; }
+.offer .note { font-size: 14.5px; color: var(--muted); margin: 6px 0 0; }
 .updated { font-size: 13px; color: var(--muted); margin-top: 26px; }
 
 /* ------------------------------
@@ -403,6 +415,10 @@ footer img { height: 46px; width: auto; filter: brightness(0) invert(1); }
 
   .price-grid { grid-template-columns: 1fr; }
   .price-card.featured { grid-column: auto; }
+  .offer-grid { grid-template-columns: 1fr; border-top: 0; }
+  .offer, .offer:first-child { padding: 18px 0; border-top: 1px solid var(--line); }
+  .offer + .offer { border-left: 0; }
+  .offer:last-child { padding-bottom: 0; }
   .review-card { width: 340px; min-height: 120px; padding: 16px; }
   .review-header h5 { font-size: 13px; max-width: 150px; }
   .review-card p { font-size: 12px; }

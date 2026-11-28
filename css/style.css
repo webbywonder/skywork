@@ -177,6 +177,7 @@ section { padding: 90px 0; }
 .offer .name { font-size: 14px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
 .offer .amount { font-family: "Gloock", serif; font-size: 30px; color: var(--ink); }
 .offer .amount small { font-family: "Schibsted Grotesk", sans-serif; font-size: 14px; color: var(--muted); }
+.offer .save { font-size: 14px; font-weight: 600; color: var(--sky); margin-top: 3px; }
 .offer .note { font-size: 14.5px; color: var(--muted); margin: 6px 0 0; }
 .updated { font-size: 13px; color: var(--muted); margin-top: 26px; }
 

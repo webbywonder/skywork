@@ -100,7 +100,7 @@ A: Absolutely! We encourage bringing your own healthy vegetarian meals. Our micr
 A: Air purifiers for clean air, water purifiers for safe drinking water, 24/7 security cameras, ergonomic seating, regular cleaning, and a professional work environment.
 
 **Q: What are your rates?**
-A: Virtual Meeting Pass: ₹300 (1-3 hours, ₹100 each additional hour) | Full Day Pass: ₹500 | Monthly: ₹6,000. Paid in advance: 12 months at ₹5,000 a month (2 months free) | 6 months at ₹5,500 a month (15 days free) | 3 months at ₹5,750 a month (save ₹750)
+A: Virtual Meeting Pass: ₹300 (1-3 hours, ₹100 each additional hour) | Full Day Pass: ₹500 | Monthly: ₹6,000. Paid in advance: 12 months at ₹5,000 a month (₹60,000, save ₹12,000, 2 months free) | 6 months at ₹5,250 a month (₹31,500, save ₹4,500) | 3 months at ₹5,500 a month (₹16,500, save ₹1,500)
 
 **Q: Is parking available?**
 A: We're located in a residential building. Two-wheeler (bike/scooter) parking is available. Four-wheeler parking is not available. Our location steps from Borivali station makes public transport very convenient.

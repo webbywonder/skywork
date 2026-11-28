@@ -76,7 +76,7 @@ Section order is unchanged: navbar, hero (with ticker), about, pricing, gallery,
 ## Content/fact changes (source of truth: owner's outreach message + session corrections, 2026-08-08)
 
 - Pricing (owner update at PR stage, 2026-08-08): Virtual Meeting Pass ₹350 (1-3 hrs; additional hour ₹100) · Full Day ₹600 · Monthly ₹6,000 (featured). Half-Day, Weekly, and 15-Day plans removed.
-- Pricing (owner update, 2026-11-28, replaces the line above): Virtual Meeting Pass ₹300 (1-3 hrs; additional hour ₹100) · Full Day ₹500 · Monthly ₹6,000 (featured). New "Commit longer, pay less" panel under the cards, all paid in advance: 12 months ₹5,000/month (2 months free, ₹60,000) · 6 months ₹5,000/month (1 month free, ₹30,000) · 3 months ₹5,000/month (15 days free, ₹15,000). Free time is counted inside the term: 12 months with 2 free means paying for 10, so each total is ₹6,000 times the months paid for, and every offer works out to ₹5,000 a month (owner's call, same day).
+- Pricing (owner update, 2026-11-28, replaces the line above): Virtual Meeting Pass ₹300 (1-3 hrs; additional hour ₹100) · Full Day ₹500 · Monthly ₹6,000 (featured). New "Commit longer, pay less" panel under the cards, all paid in advance: 12 months ₹5,000/month (₹60,000) · 6 months ₹5,250/month (₹31,500) · 3 months ₹5,500/month (₹16,500). Each total is the monthly rate times the months. The offers show no free months (owner's call, same day).
 - **Shared Cabin removed from pricing** (still described in About).
 - **No on-site parking**; public parking near Borivali railway station is available for members to use (FAQ correction, replaces the two-wheeler answer).
 - **Vegetarian-Only (strict)** wording kept everywhere.

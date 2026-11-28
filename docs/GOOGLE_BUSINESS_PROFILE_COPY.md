@@ -24,7 +24,7 @@ Premium co-working space on the 15th floor near Borivali railway station. We bel
 - Stunning city views from 15th floor
 
 📍 **Unbeatable Location:**
-Steps from Borivali station with easy access to cafes, restaurants, and public transport. Borivali Railway Station (East) is about 150 m away, a 2-minute walk. The Borivali (E) Station bus stop is about 50 m away, a 1-minute walk. Devipada Metro Station is about 1 km away, a 12-minute walk or a short auto ride. Buses and auto-rickshaws are available outside the station. On Ola, Uber or any taxi app, just search for SkyWork. Landmark: above Hotel Nice Stay, Gate No. 2, beside TJSB Bank.
+Steps from Borivali station with easy access to cafes, restaurants, and public transport. Borivali Railway Station (East) is about 150 m away, a 2-minute walk. The Borivali (E) Station bus stop is about 50 m away, a 1-minute walk. Devipada Metro Station is about 1 km away, a 12-minute walk or a short auto ride. Buses and auto-rickshaws are available outside the station. On Ola, Uber or any taxi app, just search for "SkyWork Coworking". Landmark: above Hotel Nice Stay, Gate No. 2, beside TJSB Bank.
 
 💰 **Flexible Plans:**
 Virtual Meeting Pass (₹200), Daily Pass (₹300), Weekly (₹1,500), Monthly (₹5,000), Private Cabin (₹12,000)

@@ -78,6 +78,7 @@ Section order is unchanged: navbar, hero (with ticker), about, pricing, gallery,
 - Pricing (owner update at PR stage, 2026-08-08): Virtual Meeting Pass ₹350 (1-3 hrs; additional hour ₹100) · Full Day ₹600 · Monthly ₹6,000 (featured). Half-Day, Weekly, and 15-Day plans removed.
 - **Shared Cabin removed from pricing** (still described in About).
 - **No on-site parking**; public parking near Borivali railway station is available for members to use (FAQ correction, replaces the two-wheeler answer).
+- **Getting here** (owner update, 2026-11-28): Borivali Railway Station (East) about 150 m, a few minutes' walk · Borivali (E) Station bus stop about 50 m · Devipada Metro Station about 1 km · buses and auto-rickshaws outside Borivali Railway Station (East) · landmarks: the station's east side and Kasturba Road Police Station. Shown as a "Getting here" list in the contact section, a "How do I get to SkyWork?" FAQ (also in the FAQ structured data), llms.txt and llms-full.txt.
 - **Vegetarian-Only (strict)** wording kept everywhere.
 - **No smoking and no alcohol** anywhere in the workspace (new FAQ).
 - **Quiet workspace policy** (new): silent working space; virtual meetings at the desk are fine; phone calls happen in the passage near the lift.

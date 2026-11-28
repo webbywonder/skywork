@@ -71,6 +71,7 @@ Update the `.gallery-grid` anchors in index.html. Visible tiles are `.g` anchors
 
 ### Changing Contact Information
 - Address: the "Location" `.c-item` inside `.contact-grid` in `index.html`
+- Transport and landmarks: the "Getting here" `.c-item` (a `.transit` list) below the address, plus the "How do I get to SkyWork?" FAQ, which appears twice in `index.html` (the accordion and the FAQ structured data). Keep both FAQ copies, `llms.txt` and `llms-full.txt` saying the same distances.
 - Phone: Update the decoded number in `js/main.js:172` (NOT the encoded version on line 166)
 - Google Maps: Replace iframe src on `index.html:292`
 

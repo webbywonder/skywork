@@ -24,7 +24,7 @@ Premium co-working space on the 15th floor near Borivali railway station. We bel
 - Stunning city views from 15th floor
 
 📍 **Unbeatable Location:**
-Steps from Borivali station with easy access to cafes, restaurants, and public transport.
+Steps from Borivali station with easy access to cafes, restaurants, and public transport. Borivali Railway Station (East) is about 150 m away, a few minutes' walk. The Borivali (E) Station bus stop is about 50 m away and Devipada Metro Station about 1 km. Buses and auto-rickshaws are available outside the station. Landmark: behind Kasturba Road Police Station.
 
 💰 **Flexible Plans:**
 Virtual Meeting Pass (₹200), Daily Pass (₹300), Weekly (₹1,500), Monthly (₹5,000), Private Cabin (₹12,000)
